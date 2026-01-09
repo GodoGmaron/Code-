@@ -1,0 +1,27 @@
+[
+  {
+    "id": "1767924631741",
+    "title": "サンプル",
+    "overview": "サンプル",
+    "useCase": "",
+    "setupGuide": "",
+    "codeUnits": [
+      {
+        "name": "サンプル",
+        "service": "Spreadsheet",
+        "role": "サンプル",
+        "code": "サンプル",
+        "guide": ""
+      },
+      {
+        "name": "サンプル",
+        "service": "Spreadsheet",
+        "role": "サンプル",
+        "code": "サンプル",
+        "guide": ""
+      }
+    ],
+    "createdAt": "2026-01-09T02:10:31.741Z",
+    "updatedAt": "2026-01-09T02:10:31.741Z"
+  }
+]
